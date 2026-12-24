@@ -357,6 +357,12 @@ function onPointerDown(event: MouseEvent): void {
     background-color: var(--bd-danger);
     color: #fff;
   }
+
+  /* Au doigt, 44px de cible en px : la croix seule en fait à peine 20. */
+  @media (pointer: coarse) {
+    min-height: 44px;
+    min-width: 44px;
+  }
 }
 
 /* Seul le corps défile : la dialog ne dépasse jamais du viewport. */
